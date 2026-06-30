@@ -1,0 +1,20 @@
+[
+  "tests/test_api.py::test_api_forecast_demand",
+  "tests/test_api.py::test_api_inventory_status",
+  "tests/test_api.py::test_api_routes_optimize",
+  "tests/test_api.py::test_api_simulate_data",
+  "tests/test_api.py::test_read_root",
+  "tests/test_forecasting.py::test_forecasting_engine",
+  "tests/test_forecasting.py::test_forecasting_fallback",
+  "tests/test_inventory.py::test_calculate_reorder_point",
+  "tests/test_inventory.py::test_calculate_safety_stock_scaling",
+  "tests/test_inventory.py::test_optimize_inventory_status",
+  "tests/test_routing.py::test_dynamic_delays_routing",
+  "tests/test_routing.py::test_optimize_delivery_sequence",
+  "tests/test_routing.py::test_optimize_single_route",
+  "tests/test_routing.py::test_route_building",
+  "tests/test_simulation.py::test_festive_multiplier",
+  "tests/test_simulation.py::test_generate_current_state",
+  "tests/test_simulation.py::test_generate_logistics_logs",
+  "tests/test_simulation.py::test_generate_sales_history"
+]
